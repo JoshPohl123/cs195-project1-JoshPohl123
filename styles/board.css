@@ -1,0 +1,47 @@
+body {
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    background-color: #333;
+    padding: 1rem 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn.start {
+    background-color: green;
+    color: white;
+}
+
+.btn.stop {
+    background-color: red;
+    color: white;
+}
+
+.boardItem {
+    background-color: grey;
+    color: gray;
+    height: 8vh;
+}
+
+.boardItem.note {
+    display: flex;
+    background-color: blue;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+}
+
+.boardItem.note.correct {
+    background-color: greenyellow;
+}
+
+.boardItem.boardItem.note.incorrect {
+    background-color: red;
+}
+
+.hidden {
+    display: none;
+}
