@@ -63,6 +63,9 @@ Gave me the code and instructions for using a python module to convert
 youtube videos to mp3 files to use as audios for my game. I did not know
 there was a python module for doing this and it was very useful
 
+https://chatgpt.com/share/68e99793-f728-8000-b304-58c3a74af126
+Made header mobile responsive
+
 https://elevenlabs.io/app/sound-effects
 I used elevenlabs to make the sounds effects for my game
 
@@ -75,7 +78,7 @@ with understanding how to optimize my javascript/DOM interactions. Those are the
 help with AI, and was a key learning tool in assemblying all of my project's pieces. Besides the re-arranging of some 
 actions, ChatGPT only gave me the simple lines of code I need to know in order to build apon my game. The most clear example of that
 is when it showed me how to create and store objects in localStorage. From there I was able to add additional localStorage fields and items
-to my fields unassisted.
+to my fields unassisted. ChatGPT was also great for adding mobile friendly styling on to the styling I wanted.
 
 https://getbootstrap.com/docs/5.3/getting-started/introduction/
 Used for components/styling
