@@ -5,19 +5,77 @@ body {
 header {
     display: flex;
     background-color: #333;
-    padding: 1rem 0;
+    color: white;
+    padding: 2rem 0;
     justify-content: center;
     align-items: center;
+    position: relative;
 }
 
-.btn.start {
+.highscore-container {
+    left: 10%;
+    position: absolute;
+}
+
+.highscore-points {
+    display: flex;
+    justify-content: center;
+}
+
+.score-container {
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+}
+
+.score-label {
+    font-size: x-large;
+    font-weight: bolder;
+    justify-content: center;
+}
+
+.score-points {
+    display: flex;
+    justify-content: center;
+}
+
+.finalscore-label {
+    font-size: large;
+    font-weight: bolder;
+    justify-content: center;
+}
+
+.finalscore-points {
+    display: flex;
+    justify-content: center;
+}
+
+.btn.easy {
     background-color: green;
+    color: white;
+}
+
+.btn.medium {
+    background-color: orange;
+    color: white;
+}
+
+.btn.hard {
+    background-color: red;
     color: white;
 }
 
 .btn.stop {
     background-color: red;
     color: white;
+    position: absolute;
+    right: 10%;
+}
+
+.btn.rules {
+    position: absolute;
+    right: 10%;
+    top: 10%;
 }
 
 .boardItem {
@@ -44,4 +102,14 @@ header {
 
 .hidden {
     display: none;
+}
+
+.modal-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-title {
+    font-size: xx-large;
 }
