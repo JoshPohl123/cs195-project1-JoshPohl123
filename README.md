@@ -1,5 +1,5 @@
 # cs195-project1-JoshPohl123
-Welcome to a Piano Tiles/Guitar Hero Remake. This game is designed for keyboard use, so if you are on mobile
+Welcome to Music Tiles, a Piano Tiles/Guitar Hero Remake. This game is designed for keyboard use, so if you are on mobile
 I would suggest getting a wireless keyboard or switch to a PC. If you choose to play on mobile with a keyboard
 play vertically.
 
@@ -11,6 +11,11 @@ play vertically.
 - Modals features for difficulty selection, game instructions, and game over notification
 - Reactive game components (falling animation, color changing)
 - Features Endless play for high score achievers, and simple lose conditions (3 mistakes or stop button)
+
+## Learn Something New Feature:
+- I learned how to use localStorage using javascript
+- I learned how to create modals
+- I learned about how to utilize html elements as Object Oriented Classes
 
 ## How To Play:
 This game runs and endless amount of music. As the music plays blocks fall from the SKY!!! When the blocks
@@ -95,9 +100,3 @@ Bruno Mars - Count on Me (repost)
 
 https://www.youtube.com/watch?v=UlyIKdSmq0Y (song5)
 Sing 2 | There's Nothing Holdin' Me Back Song | Sing 2
-
-
-Learn Something New Feature:
-- I learned how to use localStorage using javascript
-- I learned how to create modals
-- I learned about how to utilize html elements as Object Oriented Classes

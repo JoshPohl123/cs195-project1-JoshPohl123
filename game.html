@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Tiles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles/board.css">
+</head>
+<body>
+    <header class="container-fluid py-2">
+        <div class="d-flex flex-wrap justify-content-between align-items-center w-100">
+
+            <!-- High Score -->
+            <div class="col-12 col-md-auto mb-2 mb-md-0 d-flex justify-content-center justify-content-md-start align-items-center gap-2">
+                <label class="score-label mb-0">High Score:</label>
+                <p class="highscore-points border mb-0 px-2 py-1 rounded">000</p>
+            </div>
+
+            <!-- Score -->
+            <div class="col-12 col-md-auto mb-2 mb-md-0 d-flex justify-content-center justify-content-md-start align-items-center gap-2">
+                <label class="score-label mb-0">Score:</label>
+                <p class="score-points border mb-0 px-2 py-1 rounded">000</p>
+            </div>
+
+            <!-- Stop Button -->
+            <div class="col-12 col-md-auto d-flex justify-content-center justify-content-md-end">
+                <button type="button" id="stop" class="btn btn-danger px-4">Stop Game</button>
+            </div>
+
+        </div>
+    </header>
+    <div class="modal fade" id="gameModal" data-bs-backdrop="static" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <button type="button" class="btn btn-primary rules" data-bs-toggle="modal" data-bs-target="#rulesModal">Rules</button>
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="staticBackdropLabel"><strong>Select Difficulty</strong></h1>
+                </div>
+                <div class="modal-body">
+                    <span>
+                        <button type="button" class="btn easy" id="easy">Easy</button>
+                        <button type="button" class="btn medium" id="medium">Medium</button>
+                        <button type="button" class="btn hard" id="hard">Hard</button>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="gameOverModal" data-bs-backdrop="static" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="staticBackdropLabel"><strong>Game Over</strong></h1>
+                </div>
+                <div class="modal-body">
+                    <label class="finalscore-label">Score:</label>
+                    <p class="finalscore-points border">000</p>
+                    <button type="button" class="btn btn-primary gameOver" id="gameOver">New Game?</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="rulesModal" data-bs-backdrop="static" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="staticBackdropLabel"><strong>Rules</strong></h1>
+                </div>
+                <div class="modal-body">
+                    <p class="border">
+                        Welcome to Music Tiles, a Piano Tiles/Guitar Hero Remake. This game is designed for keyboard use, so if you are on mobile
+                        I would suggest getting a wireless keyboard or switch to a PC. If you choose to play on mobile with a keyboard
+                        play vertically.<br><br>
+
+                        <strong>How To Play:</strong><br>
+
+                        This game runs and endless amount of music. As the music plays blocks fall from the SKY!!! When the blocks
+                        reach the bottom row of the screen press the arrow key that matches with the icon on the block (those are the notes)
+                        to score points. Your goal is to get as many points as you can!<br><br>
+
+                        Watch out for pressing the wrong key, 3 wrong presses and it is GAME OVER!!!
+                        Don't worry, this game is not too punishing, if you miss pressing a key and a block passes then you are safe.
+                        The only downside is you don't get points for missed blocks. If you wish for the game to end early, just press the
+                        stop button.<br><br>
+
+                        There are 3 difficulties: Easy, Medium, and Hard. They only change the speed that the blocks fall.<br><br>
+
+                        Got all of that???
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#gameModal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container text-center"></div>
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/gameBoard.js"></script>
+</body>
+</html>
