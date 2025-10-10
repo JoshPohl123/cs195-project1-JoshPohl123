@@ -37,5 +37,17 @@ https://suno.com/create
 I used Suno to create a song for my game to play
 
 
+AI Reflection:
+Using AI was great for filling in the knowledge gap of what functions are out there with javascript, along 
+with understanding how to optimize my javascript/DOM interactions. Those are the areas that I had the most 
+help with AI, and was a key learning tool in assemblying all of my project's pieces. Besides the re-arranging of some 
+actions, ChatGPT only gave me the simple lines of code I need to know in order to build apon my game. The most clear example of that
+is when it showed me how to create and store objects in localStorage. From there I was able to add additional localStorage fields and items
+to my fields unassisted.
+
+
 https://getbootstrap.com/docs/5.3/getting-started/introduction/
 Used for components/styling
+
+https://www.w3schools.com/html/default.asp
+HTML documentation guide
