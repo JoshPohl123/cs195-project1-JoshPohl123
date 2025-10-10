@@ -1,6 +1,35 @@
 # cs195-project1-JoshPohl123
+Welcome to a Piano Tiles/Guitar Hero Remake. This game is designed for keyboard use, so if you are on mobile
+I would suggest getting a wireless keyboard or switch to a PC.
 
-Sources
+## Core Features:
+
+- Header score board, featuring high score, current score, and a stop button
+- Game board that features stateful storage of game pieces that is togglable by start/stop controls
+- Audio features that mesh with the games functions (current song, song rotation, wrong input, game over)
+- Modals features for difficulty selection, game instructions, and game over notification
+- Reactive game components (falling animation, color changing)
+- Features Endless play for high score achievers, and simple lose conditions (3 mistakes or stop button)
+
+## How To Play:
+This game runs and endless amount of music. As the music plays blocks fall from the SKY!!! When the blocks
+reach the bottom row of the screen press the arrow key that matches with the icon on the block (those are the notes)
+to score points. Your goal is to get as many points as you can!
+
+
+Watch out for pressing the wrong key, 3 wrong presses and it is GAME OVER!!!
+Don't worry, this game is not too punishing, if you miss pressing a key and a block passes then you are safe.
+The only downside is you don't get points for missed blocks. If you wish for the game to end early, just press the
+stop button.
+
+
+There are 3 difficulties: Easy, Medium, and Hard. They only change the speed that the blocks fall.
+
+
+Got all of that???
+
+
+## Sources:
 
 https://chatgpt.com/share/68e317bc-5f4c-8000-ba6a-906e06789ce1 (gameBoard.js 47-60)
 Helped remind me how to manipulate nested DOM objects
@@ -29,13 +58,16 @@ there can be a delay because the program is trying to load the audio file and pl
 https://chatgpt.com/share/68e8a6d9-5780-8000-9338-abe9f86afd8c (gameBoard.js 219)
 Showed me I was missing the index for grabbing the html element I wanted.
 
+https://chatgpt.com/share/68e98e38-98f8-8000-9362-c171d13b40c9
+Gave me the code and instructions for using a python module to convert
+youtube videos to mp3 files to use as audios for my game. I did not know
+there was a python module for doing this and it was very useful
 
 https://elevenlabs.io/app/sound-effects
 I used elevenlabs to make the sounds effects for my game
 
-https://suno.com/create
-I used Suno to create a song for my game to play
-
+https://suno.com/create (song1, song2)
+I used Suno to create 2 songs for my game to play
 
 AI Reflection:
 Using AI was great for filling in the knowledge gap of what functions are out there with javascript, along 
@@ -45,9 +77,23 @@ actions, ChatGPT only gave me the simple lines of code I need to know in order t
 is when it showed me how to create and store objects in localStorage. From there I was able to add additional localStorage fields and items
 to my fields unassisted.
 
-
 https://getbootstrap.com/docs/5.3/getting-started/introduction/
 Used for components/styling
 
 https://www.w3schools.com/html/default.asp
 HTML documentation guide
+
+https://www.youtube.com/watch?v=HXjAm_Tlj3E (song3)
+Shaboozey - Good News (repost)
+
+https://www.youtube.com/watch?v=R533DDds3RY (song4)
+Bruno Mars - Count on Me (repost)
+
+https://www.youtube.com/watch?v=UlyIKdSmq0Y (song5)
+Sing 2 | There's Nothing Holdin' Me Back Song | Sing 2
+
+
+Learn Something New Feature:
+- I learned how to use localStorage using javascript
+- I learned how to create modals
+- I learned about how to utilize html elements as Object Oriented Classes

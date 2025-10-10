@@ -9,24 +9,27 @@
     <link rel="stylesheet" href="styles/board.css">
 </head>
 <body>
-    <header>
-        <div class="highscore-container">
-            <span>
-                <label class="score-label">High Score:</label>
-                <p class="highscore-points border">000</p>
-            </span>
-            
-        </div>
+    <header class="container-fluid py-2">
+        <div class="d-flex flex-wrap justify-content-between align-items-center w-100">
 
-        <div class="score-container">
-            <span>
-                <label class="score-label">Score:</label>
-                <p class="score-points border">000</p>
-            </span>
-            
+            <!-- High Score -->
+            <div class="d-flex align-items-center gap-2 flex-grow-1 justify-content-start">
+            <label class="score-label mb-0">High Score:</label>
+            <p class="highscore-points border mb-0 px-2 py-1 rounded">000</p>
+            </div>
+
+            <!-- Score -->
+            <div class="d-flex align-items-center gap-2 flex-grow-1 justify-content-center">
+            <label class="score-label mb-0">Score:</label>
+            <p class="score-points border mb-0 px-2 py-1 rounded">000</p>
+            </div>
+
+            <!-- Stop Button -->
+            <div class="d-flex flex-grow-1 justify-content-end">
+            <button type="button" id="stop" class="btn btn-danger px-4">Stop Game</button>
+            </div>
+
         </div>
-            
-        <button type="button" id="stop" class="btn stop">Stop Game</button>
     </header>
     <div class="modal fade" id="gameModal" data-bs-backdrop="static" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
@@ -69,7 +72,7 @@
                 </div>
                 <div class="modal-body">
                     <p class="border">
-                        Welcome to a Piano Tiles Remake. This game is designed for keyboard use, so if you are on mobile
+                        Welcome to a Piano Tiles/Guitar Hero Remake. This game is designed for keyboard use, so if you are on mobile
                         I would suggest getting a wireless keyboard or switch to a PC.<br><br>
 
                         <strong>How To Play:</strong><br>
@@ -80,7 +83,8 @@
 
                         Watch out for pressing the wrong key, 3 wrong presses and it is GAME OVER!!!
                         Don't worry, this game is not too punishing, if you miss pressing a key and a block passes then you are safe.
-                        The only downside is you don't get points for missed blocks.<br><br>
+                        The only downside is you don't get points for missed blocks. If you wish for the game to end early, just press the
+                        stop button.<br><br>
 
                         There are 3 difficulties: Easy, Medium, and Hard. They only change the speed that the blocks fall.<br><br>
 

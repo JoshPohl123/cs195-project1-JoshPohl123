@@ -13,11 +13,17 @@ const sounds = {
 
 const music = {
     song1: new Audio("assets/audio/song1.mp3"),
-    song2: new Audio("assets/audio/song2.mp3")
+    song2: new Audio("assets/audio/song2.mp3"),
+    song3: new Audio("assets/audio/song3.mp3"),
+    song4: new Audio("assets/audio/song4.mp3"),
+    song5: new Audio("assets/audio/song5.mp3"),
 };
 const music_list = [
     "song1",
     "song2",
+    "song3",
+    "song4",
+    "song5",
 ];
 
 // ------------------------------ Game Initialization ------------------------------
@@ -55,6 +61,9 @@ function gameControll() {
 
     if (gameState.gameOver) {
         sounds.gameOver.play();
+        songSelect.index = null;
+        console.log("gameO new song", songSelect.index);
+        songSelection(songSelect, gameState);
 
         console.log("Showing Game Over");
         const modalOv = document.getElementById("gameOverModal");
