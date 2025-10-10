@@ -1,6 +1,7 @@
 # cs195-project1-JoshPohl123
 Welcome to a Piano Tiles/Guitar Hero Remake. This game is designed for keyboard use, so if you are on mobile
-I would suggest getting a wireless keyboard or switch to a PC.
+I would suggest getting a wireless keyboard or switch to a PC. If you choose to play on mobile with a keyboard
+play vertically.
 
 ## Core Features:
 
