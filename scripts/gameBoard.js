@@ -7,7 +7,7 @@ const KEY_LIST = ["bi bi-arrow-right", "bi bi-arrow-left", "bi bi-arrow-up", "bi
 const KEY_LENGTH = 4;
 const DIFFICULTY = [1000, 750, 500];
 const sounds = {
-  wrong: new Audio("/assets/audio/error-audio.wav"),
+  wrong: new Audio("assets/audio/error-audio.wav"),
   gameOver: new Audio("assets/audio/game-over-audio.wav"),
 };
 
