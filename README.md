@@ -5,6 +5,7 @@ play vertically.
 
 ## Core Features:
 
+- Landing Page
 - Header score board, featuring high score, current score, and a stop button
 - Game board that features stateful storage of game pieces that is togglable by start/stop controls
 - Audio features that mesh with the games functions (current song, song rotation, wrong input, game over)
