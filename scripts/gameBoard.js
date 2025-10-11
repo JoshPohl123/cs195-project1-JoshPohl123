@@ -11,20 +11,27 @@ const sounds = {
   gameOver: new Audio("assets/audio/game-over-audio.wav"),
 };
 
-const music = {
-    song1: new Audio("assets/audio/song1.mp3"),
-    song2: new Audio("assets/audio/song2.mp3"),
-    song3: new Audio("assets/audio/song3.mp3"),
-    song4: new Audio("assets/audio/song4.mp3"),
-    song5: new Audio("assets/audio/song5.mp3"),
-};
-const music_list = [
-    "song1",
-    "song2",
-    "song3",
-    "song4",
-    "song5",
-];
+const music = {};
+const music_list = [];
+if (window.matchMedia("(max-width: 768px)").matches) {
+    music.song1 = new Audio("assets/audio/song1.mp3"),
+    music.song2 = new Audio("assets/audio/song2.mp3"),
+
+    music_list.push("song1");
+    music_list.push("song2");
+} else {
+    music.song1 = new Audio("assets/audio/song1.mp3"),
+    music.song2 = new Audio("assets/audio/song2.mp3"),
+    music.song3 = new Audio("assets/audio/song3.mp3"),
+    music.song4 = new Audio("assets/audio/song4.mp3"),
+    music.song5 = new Audio("assets/audio/song5.mp3"),
+
+    music_list.push("song1");
+    music_list.push("song2");
+    music_list.push("song3");
+    music_list.push("song4");
+    music_list.push("song5");
+}
 
 // ------------------------------ Game Initialization ------------------------------
 gameControll();
